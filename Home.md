@@ -1,4 +1,4 @@
-### Índice
+# Índice
 
 ## 1. Introducción
 * Breve descripción del proyecto y sus objetivos.
